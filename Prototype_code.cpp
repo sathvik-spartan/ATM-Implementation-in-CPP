@@ -98,7 +98,7 @@ public:											// public member functions
 		{
 			cout << endl << "Invalid Input or Insufficient Balance";
 			cin.ignore();
-      cin.get();				//getch is to hold the screen ( untill user press any key )
+      cin.get();				//This is to hold the screen ( untill user press any key )
 		}
 	}
 
@@ -155,9 +155,9 @@ int main()
 				{
 				case 1:								// if user presses 1 
 					cout << endl << "Your Bank balance is :" << user1.getBalance(); 
-													// getBalance is ... printing the users									bank balance
+													// getBalance is ... printing the users bank balance
 					cin.ignore();
-          cin.get();
+          			cin.get();
 					break;
 
 
@@ -206,9 +206,9 @@ int main()
 		{
 			cout << endl << "User Details are Invalid !!! ";
 			cin.ignore();
-      cin.get();
+      		cin.get();
 		}
-	} while (1);						//LOGIN		// condition will always TRUE and loop is										capable of running infinite times
+	} while (1);						//LOGIN		// condition will always TRUE and loop is capable of running infinite times
 
 	return 0;
 }
